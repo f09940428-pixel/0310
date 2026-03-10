@@ -1,0 +1,7 @@
+(function() {
+  var abtMetaTag = document.createElement('meta');
+  abtMetaTag.name = "ntm-abt";
+  abtMetaTag.content = '[{"eid":"AA-WEB-2-050","version_id":"2","vid":"8","is_control":false,"id_type":"user_id","extra_param":{"stms":["100407189","100407255","100411793"]}},{"eid":"AA-WEB-2-100","version_id":"2","vid":"12","is_control":true,"id_type":"user_id","extra_param":{"stms":["100407189","100407255","100411793"]}},{"eid":"TS-SHP-RANK-26","version_id":"1","vid":"1","is_control":true,"id_type":"user_id","extra_param":{"bt":"0","ssuids":["shopping"],"stms":["100183655","100360185"]}},{"eid":"AA-APP-2-100","version_id":"1","vid":"2","is_control":true,"id_type":"user_id","extra_param":{"stms":["100411802"]}}]';
+  document.head.appendChild(abtMetaTag);
+})();
+
